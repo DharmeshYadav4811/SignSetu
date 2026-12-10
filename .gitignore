@@ -1,0 +1,10 @@
+node_modules/
+python_engine/venv/
+data/
+.env
+__pycache__/
+*.pth
+*.onnx
+.DS_Store
+*.md
+!/README.md

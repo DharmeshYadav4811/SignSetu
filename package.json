@@ -1,0 +1,16 @@
+{
+  "name": "final-year-pbl",
+  "version": "1.0.0",
+  "description": "A privacy-focused, edge-first web application that translates Indian Sign Language (ISL) to spoken English, and spoken English to text. It operates completely locally to ensure minimal latency and data privacy.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"node server/index.js\" \"cd python_engine && venv\\Scripts\\uvicorn app:app --port 8000 --reload\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
